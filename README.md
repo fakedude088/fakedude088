@@ -1,15 +1,24 @@
 # 👋 Hello, I'm fakedude088
 
 ### 📚 Profile
-I am a **Student** currently focused on learning the fundamentals of software development and IT. This GitHub profile serves as a space to document my learning progress, practice coding, and store my coursework.
+I am a **Student** focused on mastering full-stack web concepts, modern backend architecture, mobile app development, and low-level system performance. This GitHub repository serves as a showcase for my projects, practice code, and technical growth.
 
 ---
 
-### 🛠️ Current Learning Focus
-I am actively building my skills in the following areas:
-- **Languages:** Java, Kotlin, and SQL
-- **Environment:** Mobile development and Android optimization
-- **Tools:** Git, Android Studio, and basic command-line utilities
+### 🛠️ Tech Stack & Learning Roadmap
+
+- **Frontend & Web:** HTML5, CSS3, JavaScript (ES6+)
+- **Backend & Logic:** Python, SQL
+- **Mobile Development:** Dart (Flutter) / Kotlin
+- **Systems & Performance:** C++
+
+---
+
+### 🚀 Projects & Repositories
+- **Web & UI Practice:** Interactive web layouts and JavaScript apps.
+- **Python & Backend Work:** API integrations, data processing, and backend automation scripts.
+- **Mobile Apps:** Cross-platform (Flutter) and native Android experiments.
+- **Algorithms & Logic:** C++ data structures, low-level memory concepts, and coding challenges.
 
 ---
 
@@ -20,7 +29,4 @@ I am actively building my skills in the following areas:
 
 ---
 
-### 📂 Repository Overview
-- **Practice:** Small code snippets and logic exercises.
-- **Coursework:** Academic assignments and lab work.
-- **Configurations:** Optimization scripts and technical notes.
+📫 **Connect with me:** Feel free to check out my repositories to follow my learning journey!
